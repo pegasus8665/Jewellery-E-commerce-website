@@ -1,0 +1,106 @@
+:root {
+  /* Premium Color Palette */
+  --color-primary-bg: #111111;
+  --color-text-main: #F8F6F2;
+  --color-accent-gold: #D4AF37;
+  --color-accent-gold-hover: #b5952f;
+  --color-secondary-bg: #1a1a1a;
+  --color-border: #333333;
+  
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+
+  /* Spacing */
+  --spacing-container: 1200px;
+  --spacing-section: 8rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-primary-bg);
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  color: var(--color-text-main);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+/* Utilities */
+.container {
+  max-width: var(--spacing-container);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.text-gold {
+  color: var(--color-accent-gold);
+}
+
+.bg-gold {
+  background-color: var(--color-accent-gold);
+}
+
+/* Premium Button Styles */
+.btn-primary {
+  background-color: var(--color-accent-gold);
+  color: var(--color-primary-bg);
+  padding: 1rem 2.5rem;
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  border: 1px solid var(--color-accent-gold);
+}
+
+.btn-primary:hover {
+  background-color: transparent;
+  color: var(--color-accent-gold);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-text-main);
+  padding: 1rem 2.5rem;
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  border: 1px solid var(--color-text-main);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-text-main);
+  color: var(--color-primary-bg);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}

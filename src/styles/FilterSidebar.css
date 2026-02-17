@@ -1,0 +1,110 @@
+.filter-sidebar {
+    width: 250px;
+    padding-right: 2rem;
+    border-right: 1px solid var(--color-border);
+}
+
+.sidebar-title {
+    font-family: var(--font-heading);
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    letter-spacing: 0.1em;
+}
+
+.filter-group {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.filter-group:last-child {
+    border-bottom: none;
+}
+
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.filter-header h4 {
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    opacity: 0.9;
+}
+
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.filter-option {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+    position: relative;
+    padding-left: 25px;
+}
+
+.filter-option:hover {
+    opacity: 1;
+    color: var(--color-accent-gold);
+}
+
+.filter-option input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkmark {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    height: 16px;
+    width: 16px;
+    border: 1px solid var(--color-border);
+    border-radius: 2px;
+}
+
+.filter-option input:checked~.checkmark {
+    background-color: var(--color-accent-gold);
+    border-color: var(--color-accent-gold);
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.filter-option input:checked~.checkmark:after {
+    display: block;
+}
+
+.filter-option .checkmark:after {
+    left: 5px;
+    top: 1px;
+    width: 4px;
+    height: 9px;
+    border: solid var(--color-primary-bg);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+@media (max-width: 768px) {
+    .filter-sidebar {
+        display: none;
+        /* Mobile filter implementation would be a modal usually */
+    }
+}
